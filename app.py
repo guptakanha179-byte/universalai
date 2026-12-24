@@ -17,7 +17,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 # ---- Settings (badalna ho to yahin badlo) ----
 PER_MIN = 3        # ek user ek minute mein max sawal
 PER_DAY = 20       # ek user ek din mein max sawal
-GEMINI_MODELS = ["gemini-3.8-flash", "gemini-helium", "gemini-3.5-flash-lite", "gemini-3.5-flash"]
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.5-flash", "gemini-3.8-flash"]
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "meta-llama/llama-3.3-70b-instruct:free")
 
